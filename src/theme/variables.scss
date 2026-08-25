@@ -1,2 +1,42 @@
 // For information on how to create your own theme, please refer to:
 // https://ionicframework.com/docs/theming/
+/* OLSHCO maroon/red theme override */
+:root {
+  --ion-color-primary: #7a121d;
+  --ion-color-primary-rgb: 122, 18, 29;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #6b101a;
+  --ion-color-primary-tint: #862b35;
+
+  --ion-color-danger: #b3261e;
+  --ion-color-danger-rgb: 179, 38, 30;
+
+  --ion-color-warning: #d69e2e;
+  --ion-color-warning-rgb: 214, 158, 46;
+
+  --ion-color-success: #1f7a4d;
+  --ion-color-success-rgb: 31, 122, 77;
+
+  --ion-background-color: #f5f3ee;
+  --ion-background-color-rgb: 245, 243, 238;
+  --ion-text-color: #1e1e1e;
+  --ion-text-color-rgb: 30, 30, 30;
+
+  /* OLSHCO design tokens — reused across pages/components */
+  --olshco-maroon: #7a121d;
+  --olshco-maroon-deep: #5a0d15;
+  --olshco-cream: #f5f3ee;
+  --olshco-surface: #ffffff;
+  --olshco-ink: #1e1e1e;
+  --olshco-ink-muted: #707070;
+  --olshco-hairline: rgba(30, 30, 30, 0.08);
+  --olshco-amber: #d69e2e;
+  --olshco-amber-bg: #fbf1dd;
+  --olshco-danger-bg: #f9e4e2;
+  --olshco-success-bg: #e4f2ea;
+  --olshco-radius-lg: 20px;
+  --olshco-radius-md: 16px;
+  --olshco-radius-sm: 10px;
+  --olshco-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}

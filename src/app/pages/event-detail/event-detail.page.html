@@ -1,0 +1,33 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/events"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Event</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  @if (event) {
+    <div class="hero">
+      <span class="hero-badge">{{ event.category }}</span>
+      <h1 class="hero-title">{{ event.title }}</h1>
+    </div>
+
+    <div class="meta-row">
+      <ion-icon name="calendar-outline"></ion-icon>
+      <span>{{ event.date }}</span>
+    </div>
+    @if (event.location) {
+      <div class="meta-row">
+        <ion-icon name="location-outline"></ion-icon>
+        <span>{{ event.location }}</span>
+      </div>
+    }
+
+    <p class="section-eyebrow">About this event</p>
+    <p class="body-text">{{ event.description }}</p>
+  } @else {
+    <p>Event not found.</p>
+  }
+</ion-content>

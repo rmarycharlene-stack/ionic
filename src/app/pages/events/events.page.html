@@ -1,0 +1,36 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="primary">
+    <ion-title>Events</ion-title>
+  </ion-toolbar>
+  <ion-toolbar>
+    <ion-searchbar
+      [(ngModel)]="searchTerm"
+      (ionInput)="applyFilter()"
+      placeholder="Search events">
+    </ion-searchbar>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  @if (results.length > 0) {
+    <p class="result-count">{{ results.length }} {{ results.length === 1 ? 'event' : 'events' }} scheduled</p>
+    @for (item of results; track item.id) {
+      <app-content-card
+        icon="calendar-outline"
+        [title]="item.title"
+        [subtitle]="item.description"
+        badgeText="School Event"
+        badgeColor="medium"
+        [date]="item.date"
+        [location]="item.location"
+        (open)="openEvent(item.id)">
+      </app-content-card>
+    }
+  } @else {
+    <div class="empty-state">
+      <ion-icon name="calendar-outline"></ion-icon>
+      <p class="empty-title">No events found</p>
+      <p class="empty-sub">Try a different search term.</p>
+    </div>
+  }
+</ion-content>

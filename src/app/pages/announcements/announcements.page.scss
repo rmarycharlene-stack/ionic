@@ -1,0 +1,119 @@
+ion-header,
+.maroon-header-toolbar {
+  --background: #7a121d;
+  background: #7a121d;
+}
+
+.header-title {
+  --color: #ffffff;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+ion-content {
+  --background: #f5f3ee;
+}
+
+.header-container {
+  padding: 16px;
+  background: #f5f3ee;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.category-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 8px;
+  padding: 8px 0;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
+
+.category-scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+.category-pill {
+  flex: 0 0 auto;
+  border: none;
+  background: #ffffff;
+  color: #1e1e1e;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.category-pill.active {
+  background: #7a121d;
+  color: #ffffff;
+}
+
+.results-count {
+  font-size: 13px;
+  color: #707070;
+  margin: 12px 0 0;
+}
+
+.announcements-list {
+  padding: 0 16px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.announcement-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.announcement-card.emergency {
+  border-left: 5px solid #7a121d;
+}
+
+.announcement-card.important {
+  border-left: 5px solid #555555;
+}
+
+.announcement-card.urgent {
+  border-left: 5px solid #d97706;
+}
+
+.announcement-card.normal {
+  border-left: 5px solid #1e3a8a;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #7a121d;
+  margin-bottom: 6px;
+}
+
+.icon {
+  font-size: 20px;
+}
+
+.announcement-card h3 {
+  margin: 4px 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: #1e1e1e;
+}
+
+.announcement-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #707070;
+}

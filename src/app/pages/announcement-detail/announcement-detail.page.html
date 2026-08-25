@@ -1,0 +1,46 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/announcements"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Announcement</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  @if (announcement) {
+    <div class="hero" [ngClass]="'hero--' + announcement.category.toLowerCase()">
+      <span class="hero-badge">{{ announcement.category }}</span>
+      <h1 class="hero-title">{{ announcement.title }}</h1>
+      <p class="hero-meta">{{ announcement.date }} &bull; {{ announcement.audience }}</p>
+    </div>
+
+    <p class="body-text">{{ announcement.body }}</p>
+
+    <p class="section-eyebrow">Engagement</p>
+    <div class="stats-grid">
+      <div class="stat-tile">
+        <ion-icon name="eye-outline"></ion-icon>
+        <span class="stat-value">{{ announcement.views }}</span>
+        <span class="stat-label">Views</span>
+      </div>
+      <div class="stat-tile">
+        <ion-icon name="heart-outline"></ion-icon>
+        <span class="stat-value">{{ announcement.reactions }}</span>
+        <span class="stat-label">Reactions</span>
+      </div>
+      <div class="stat-tile">
+        <ion-icon name="chatbubble-outline"></ion-icon>
+        <span class="stat-value">{{ announcement.comments }}</span>
+        <span class="stat-label">Comments</span>
+      </div>
+      <div class="stat-tile">
+        <ion-icon name="checkmark-done-outline"></ion-icon>
+        <span class="stat-value">{{ announcement.acknowledgments }}</span>
+        <span class="stat-label">Acknowledged</span>
+      </div>
+    </div>
+  } @else {
+    <p>Announcement not found.</p>
+  }
+</ion-content>

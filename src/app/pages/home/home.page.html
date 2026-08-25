@@ -1,0 +1,83 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar color="primary">
+    <ion-title>OLSHCO Digital Hub</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="app-mobile-wrapper">
+    <p class="section-title">Overview</p>
+    <h1 class="page-title">Welcome back</h1>
+    <p class="page-subtitle">Here's what's happening around campus today.</p>
+
+    <ion-grid class="stats-grid">
+      <ion-row>
+        <ion-col size="6">
+          <ion-card class="stat-card">
+            <ion-card-content>
+              <span class="stat-icon stat-icon--danger" aria-hidden="true">📣</span>
+              <span class="stat-number">{{ announcementCount }}</span>
+              <span class="stat-label">Announcements</span>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+        <ion-col size="6">
+          <ion-card class="stat-card">
+            <ion-card-content>
+              <span class="stat-icon stat-icon--blue" aria-hidden="true">📅</span>
+              <span class="stat-number">{{ eventCount }}</span>
+              <span class="stat-label">Events</span>
+            </ion-card-content>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <p class="section-title">Quick actions</p>
+    <ion-grid class="actions-grid">
+      <ion-row>
+        <ion-col size="6">
+          <button class="action-tile" (click)="goToAnnouncements()">
+            <span class="action-icon" aria-hidden="true">📣</span>
+            <span>Announcements</span>
+          </button>
+        </ion-col>
+        <ion-col size="6">
+          <button class="action-tile action-tile--events" (click)="goToEvents()">
+            <span class="action-icon" aria-hidden="true">📅</span>
+            <span>Events</span>
+          </button>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+
+    @if (featured) {
+      <p class="section-title">Featured announcement</p>
+      <button class="featured-card" type="button" (click)="goToAnnouncement(featured.id)">
+        <span class="featured-badge">{{ featured.category }}</span>
+        <span class="featured-title">{{ featured.title }}</span>
+        <span class="featured-date">
+          <span aria-hidden="true">📅</span> {{ featured.date }}
+        </span>
+        <span class="featured-cta">Read announcement →</span>
+      </button>
+    }
+
+    <div class="section-header-row">
+      <p class="section-title no-margin">Events to watch</p>
+      <button class="link-btn" (click)="goToEvents()">View all</button>
+    </div>
+    @for (event of upcomingEvents; track event.id) {
+      <app-content-card
+        icon="calendar-outline"
+        [title]="event.title"
+        [subtitle]="event.description"
+        badgeText="School Event"
+        badgeColor="medium"
+        [date]="event.date"
+        [location]="event.location"
+        (open)="goToEvent(event.id)">
+      </app-content-card>
+    }
+  </div>
+</ion-content>

@@ -1,0 +1,22 @@
+ion-tab-bar {
+  --border: 1px solid var(--olshco-hairline);
+  padding-top: 4px;
+  height: 60px;
+}
+
+ion-tab-button {
+  --color: #a39d97;
+  --color-selected: var(--olshco-maroon);
+  font-weight: 600;
+}
+
+ion-tab-button .tab-emoji {
+  font-size: 20px;
+  line-height: 1;
+}
+
+ion-tab-button ion-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  margin-top: 2px;
+}

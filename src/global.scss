@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
 /*
  * App Global CSS
  * ----------------------------------------------------------------------------
@@ -8,6 +10,18 @@
  * For more information on global stylesheets, visit the documentation:
  * https://ionicframework.com/docs/layout/global-stylesheets
  */
+
+* {
+	font-family: 'Plus Jakarta Sans', -apple-system, sans-serif !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+ion-title {
+	font-weight: 800;
+}
 
 /* Core CSS required for Ionic components to work properly */
 @import "@ionic/angular/css/core.css";
@@ -25,13 +39,48 @@
 @import "@ionic/angular/css/text-transformation.css";
 @import "@ionic/angular/css/flex-utils.css";
 
-/**
- * Ionic Dark Mode
- * -----------------------------------------------------
- * For more info, please see:
- * https://ionicframework.com/docs/theming/dark-mode
- */
+:root {
+	color-scheme: light;
+}
 
-/* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import '@ionic/angular/css/palettes/dark.system.css';
+html,
+body,
+ion-app {
+	background: var(--olshco-cream);
+	color: var(--olshco-ink);
+}
+
+ion-content {
+	--background: var(--olshco-cream);
+	--color: var(--olshco-ink);
+}
+
+ion-header,
+ion-toolbar,
+ion-tab-bar {
+	--background: var(--olshco-cream);
+	--color: var(--olshco-ink);
+	background: var(--olshco-cream);
+}
+
+ion-toolbar.ion-color {
+	--background: var(--olshco-cream);
+	--color: var(--olshco-ink);
+	--ion-color-base: var(--olshco-cream);
+	--ion-color-contrast: var(--olshco-ink);
+}
+
+.app-mobile-wrapper {
+	width: 100%;
+	max-width: 480px;
+	min-height: 100vh;
+	margin: 0 auto;
+	box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 480px) {
+	.app-mobile-wrapper {
+		max-width: 100%;
+		box-shadow: none;
+	}
+}

@@ -1,0 +1,30 @@
+<button class="content-card" [ngClass]="accentClass" type="button" (click)="open.emit()">
+  <span class="icon-avatar">
+    <span aria-hidden="true">{{ iconEmoji }}</span>
+  </span>
+
+  <span class="card-body">
+    <span class="card-top">
+      @if (badgeText) {
+        <span class="eyebrow">{{ badgeText }}</span>
+      }
+      @if (date) {
+        <span class="dot" aria-hidden="true"></span>
+        <span class="card-date">{{ date }}</span>
+      }
+    </span>
+
+    <span class="card-title">{{ title }}</span>
+    @if (subtitle) {
+      <span class="card-subtitle">{{ subtitle }}</span>
+    }
+
+    @if (location) {
+      <span class="card-location">
+        <ion-icon name="location-outline"></ion-icon> {{ location }}
+      </span>
+    }
+  </span>
+
+  <ion-icon class="chevron" name="chevron-forward-outline"></ion-icon>
+</button>

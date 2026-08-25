@@ -1,0 +1,86 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 20px;
+  border-radius: var(--olshco-radius-lg);
+  color: #fff;
+  margin-bottom: 18px;
+  background: linear-gradient(155deg, var(--olshco-maroon), var(--olshco-maroon-deep));
+}
+
+.hero--important { background: linear-gradient(155deg, var(--ion-color-primary-tint), var(--ion-color-primary)); }
+.hero--urgent { background: linear-gradient(155deg, #d69e2e, #8a5f10); }
+.hero--normal { background: linear-gradient(155deg, #8a8680, #5b5751); }
+
+.hero-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.hero-meta {
+  margin: 0;
+  font-size: 12.5px;
+  opacity: 0.85;
+}
+
+.body-text {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--olshco-ink);
+}
+
+.section-eyebrow {
+  margin: 22px 0 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--olshco-ink-muted);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stat-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px;
+  background: var(--olshco-surface);
+  border-radius: var(--olshco-radius-md);
+  box-shadow: var(--olshco-shadow);
+}
+
+.stat-tile ion-icon {
+  font-size: 18px;
+  color: var(--olshco-maroon);
+}
+
+.stat-value {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--olshco-ink);
+}
+
+.stat-label {
+  font-size: 11.5px;
+  color: var(--olshco-ink-muted);
+}

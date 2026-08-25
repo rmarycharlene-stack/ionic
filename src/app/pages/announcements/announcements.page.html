@@ -1,0 +1,41 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="maroon-header-toolbar">
+    <ion-title class="header-title">Announcements</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [scrollY]="true">
+  <div class="header-container">
+    <ion-searchbar
+      [(ngModel)]="searchQuery"
+      placeholder="Search announcements">
+    </ion-searchbar>
+
+    <div class="category-scroll-container">
+      <button
+        *ngFor="let cat of categories"
+        class="category-pill"
+        [class.active]="selectedCategory === cat"
+        (click)="selectCategory(cat)">
+        {{ cat }}
+      </button>
+    </div>
+
+    <p class="results-count">{{ filteredAnnouncements.length }} results</p>
+  </div>
+
+  <div class="announcements-list">
+    <div
+      *ngFor="let item of filteredAnnouncements"
+      class="announcement-card"
+      [ngClass]="item.category.toLowerCase()">
+      <div class="card-header">
+        <span class="icon">{{ item.icon }}</span>
+        <span class="badge">{{ item.category }}</span>
+        <span class="date">• {{ item.date }}</span>
+      </div>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.description }}</p>
+    </div>
+  </div>
+</ion-content>
